@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+ font-family: "Playfair Display", sans-serif;
+  background-color: #BB7873;  
+  color: #007A6B;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color:#006171
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.site-header {
+  background-color: #8C3264;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #BB7873;
+}
+
+.horizontal-nav ul {
+  list-style: none;
+  display: flex;
+}
+
+.horizontal-nav li + li {
+  margin-left: 1.5rem;
+}
+
+.horizontal-nav a {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+
+
+.content-wrapper {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: #006171;  
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.image-container {
+  text-align: center;  
+}
+
+.image-container img {
+  display: block;     
+  margin: 20px auto;  
+}
